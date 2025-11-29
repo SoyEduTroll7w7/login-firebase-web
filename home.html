@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Bienvenido</title>
+  <link rel="icon" type="image/png" href="img/cara.png">
+  <link rel="stylesheet" href="css/estilos.css">
+
+  <!-- Firebase -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+</head>
+<body>
+
+  <div class="layout">
+    
+    <div class="sidebar">
+      <h1>Bienvenido al contenido privado</h1>
+
+      <button id="cerrar">Cerrar Sesión</button>
+    </div>
+
+    <div class="video-container">
+      <video controls>
+         <source src="img/bienvenida.mp4" type="video/mp4">
+      </video>
+    </div>
+
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/app.js"></script>
+  <script src="js/auth.js"></script>
+
+</body>
+</html>
